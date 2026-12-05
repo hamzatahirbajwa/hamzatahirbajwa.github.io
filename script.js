@@ -293,7 +293,7 @@
       });
 
       if (isValid) {
-        // Simulate success
+        location.href = 'mailto:hamzatahirbajwa98@gmail.com?subject=' + encodeURIComponent(fields.subject.input.value) + '&body=' + encodeURIComponent(fields.message.input.value + '\n\n' + fields.name.input.value + ' (' + fields.email.input.value + ')');
         formSuccess.classList.add('visible');
         contactForm.reset();
 

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All work | Hamza Tahir Bajwa</title>
+  <meta name="description" content="Portfolio of Hamza Tahir Bajwa — Creative Director with 12+ years of experience crafting cinematic brands, motion systems, and visual stories." />
+  <meta name="theme-color" content="#050505" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <canvas class="bg__canvas" id="bgCanvas"></canvas>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html#hero" class="nav__logo" aria-label="Home">HTB</a>
+      <nav class="nav__links" id="navLinks" aria-label="Main Navigation">
+        <a href="index.html#hero" class="nav__link active" data-nav>Home</a>
+        <a href="work.html" class="nav__link" data-nav>Work</a>
+        <a href="index.html#about" class="nav__link" data-nav>About</a>
+        <a href="index.html#experience" class="nav__link" data-nav>Experience</a>
+        <a href="index.html#skills" class="nav__link" data-nav>Skills</a>
+        <a href="index.html#contact" class="nav__link" data-nav>Contact</a>
+      </nav>
+      <a href="index.html#contact" class="nav__cta">Let's Talk</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-menu__links">
+      <a href="index.html#hero" class="mobile-menu__link" data-nav>Home</a>
+      <a href="work.html" class="mobile-menu__link" data-nav>Work</a>
+      <a href="index.html#about" class="mobile-menu__link" data-nav>About</a>
+      <a href="index.html#experience" class="mobile-menu__link" data-nav>Experience</a>
+      <a href="index.html#skills" class="mobile-menu__link" data-nav>Skills</a>
+      <a href="index.html#contact" class="mobile-menu__link" data-nav>Contact</a>
+      <a href="index.html#contact" class="mobile-menu__cta">Let's Talk</a>
+    </nav>
+  </div>
+
+  <main>
+  <section class="vw vw--page" id="work">
+    <div class="vw__wrap">
+      <h1 class="vw__title">All Work</h1>
+      <p class="vw__lead">Real estate films, ads, product videos and short form. Press any video to play it.</p>
+      <div class="vw__filters" id="vwFilters" role="group" aria-label="Filter videos by category"></div>
+      <div class="vw__grid" id="vwGrid"></div>
+      <p class="vw__drive"><a href="https://drive.google.com/drive/folders/1kJhAS89QqbZ1tQF6MDmGJxgX2NmRx9Wo" target="_blank" rel="noopener">Photography, renders and audio are in the full Drive folder</a></p>
+    </div>
+  </section>
+<dialog class="vp" id="vp" aria-labelledby="vpTitle">
+  <div class="vp__bar"><p id="vpTitle"></p><a id="vpOpen" target="_blank" rel="noopener">Open in Drive</a><button type="button" id="vpClose">Close</button></div>
+  <div class="vp__frame" id="vpFrame"></div>
+</dialog>
+</main>
+
+  <footer class="footer">
+    <div class="footer__glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="index.html#hero" class="footer__logo">HTB</a>
+          <p class="footer__tagline">Crafting cinematic brands &amp; visual stories.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer Navigation">
+          <a href="index.html#hero">Home</a><a href="work.html">Work</a><a href="index.html#about">About</a>
+          <a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__bottom"><p>&copy; 2026 HAMZA TAHIR BAJWA. All rights reserved.</p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox__content" id="lightboxContent"></div>
+  </div>
+
+  <script src="videos.js"></script>
+<script src="work.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
