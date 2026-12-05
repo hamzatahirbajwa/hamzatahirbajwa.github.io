@@ -168,12 +168,13 @@
     cards.forEach((card) => {
       const clone = card.cloneNode(true);
       clone.setAttribute('aria-hidden', 'true');
+      clone.setAttribute('tabindex', '-1');
       workTrack.appendChild(clone);
     });
 
     let isPaused = false;
     let scrollPos = 0;
-    const speed = 1.0;
+    const speed = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1.0;
 
     function renderScroll() {
       if (!isPaused) {
