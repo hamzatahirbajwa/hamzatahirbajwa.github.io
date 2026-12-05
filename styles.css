@@ -17,7 +17,7 @@
   --text-primary: #F5F3F0;
   --text-secondary: #D9D6D1;
   --text-muted: #9A948C;
-  --text-dim: #5A5650;
+  --text-dim: #8A857E;
 
   /* Accents */
   --accent-amber: #FF9A3D;
@@ -54,7 +54,7 @@
 
   /* Typography */
   --font-display: 'Anton', sans-serif;
-  --font-heading: 'Space Grotesk', sans-serif;
+  --font-heading: 'Inter', sans-serif;
   --font-body: 'Inter', sans-serif;
 
   /* Transitions */
@@ -397,7 +397,7 @@ ul, ol {
 .nav__link {
   font-family: var(--font-heading);
   font-size: 0.82rem;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--text-muted);
   padding: 8px 18px;
   border-radius: var(--radius-pill);
@@ -693,7 +693,7 @@ ul, ol {
   display: block;
   font-family: var(--font-heading);
   font-size: 0.7rem;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--text-muted);
   text-transform: uppercase;
   letter-spacing: 1.5px;
@@ -938,7 +938,7 @@ ul, ol {
 .project-card__title {
   font-family: var(--font-heading);
   font-size: clamp(1.1rem, 1.5vw, 1.3rem);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 8px;
 }
@@ -959,7 +959,7 @@ ul, ol {
 .project-card__tags span {
   font-family: var(--font-heading);
   font-size: 0.68rem;
-  font-weight: 500;
+  font-weight: 400;
   padding: 4px 12px;
   border-radius: var(--radius-pill);
   background: rgba(255, 255, 255, 0.04);
@@ -1174,7 +1174,7 @@ ul, ol {
 .timeline__role {
   font-family: var(--font-heading);
   font-size: clamp(1.1rem, 1.4vw, 1.25rem);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 4px;
 }
@@ -1254,7 +1254,7 @@ ul, ol {
 .skill-category__title {
   font-family: var(--font-heading);
   font-size: 1.1rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 8px;
 }
@@ -1299,7 +1299,7 @@ ul, ol {
   -webkit-backdrop-filter: blur(8px);
   font-family: var(--font-heading);
   font-size: 0.82rem;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--text-secondary);
   transition: all var(--duration-fast);
 }
@@ -1472,7 +1472,7 @@ a.contact__info-value:hover {
   left: 20px;
   font-family: var(--font-heading);
   font-size: 0.82rem;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--text-dim);
   pointer-events: none;
   transition: all 0.2s;
@@ -1579,7 +1579,7 @@ a.contact__info-value:hover {
 .footer__links a {
   font-family: var(--font-heading);
   font-size: 0.8rem;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--text-muted);
   transition: color var(--duration-fast);
   letter-spacing: 0.3px;
@@ -1716,7 +1716,7 @@ a.contact__info-value:hover {
 .vw__title { font-family: var(--font-display); font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1; text-transform: uppercase; color: var(--text-primary); font-weight: 400; }
 .vw__lead { font-family: var(--font-body); color: var(--text-muted); margin: 1rem 0 2rem; max-width: 55ch; line-height: 1.6; }
 .vw__filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
-.vw__filters button, .vw__more, .vp__bar button, .vp__bar a { font: 500 .85rem var(--font-heading); color: var(--text-secondary); background: var(--bg-glass); border: 1px solid var(--border-medium); border-radius: var(--radius-pill); padding: .65rem 1.1rem; cursor: pointer; text-decoration: none; }
+.vw__filters button, .vw__more, .vp__bar button, .vp__bar a { font: 400 .85rem var(--font-heading); color: var(--text-secondary); background: var(--bg-glass); border: 1px solid var(--border-medium); border-radius: var(--radius-pill); padding: .65rem 1.1rem; cursor: pointer; text-decoration: none; }
 .vw__filters button[aria-pressed="true"] { background: var(--accent-amber); border-color: var(--accent-amber); color: #050505; }
 .vw__grid { display: flex; align-items: flex-start; gap: 1rem; }
 .vw__col { flex: 1; min-width: 0; }
@@ -1755,3 +1755,31 @@ a.contact__info-value:hover {
 .vc__shot { aspect-ratio: 4 / 5; }
 .vc__shot img { height: 100%; object-fit: cover; }
 .project-card[data-video] .project-card__image { height: auto; aspect-ratio: 4 / 5; }
+
+/* ─── Type system: Anton (display) + Inter 400/600, nothing under 12px ─── */
+body, .about__intro, .about__body, .section__subtitle, .hero__subtitle, .contact__text { line-height: 1.5; }
+p { text-wrap: pretty; max-width: 65ch; }
+h1, h2, h3, .section__title { text-wrap: balance; }
+.section__subtitle { margin-inline: auto; }
+.section__subtitle, .about__body, .about__detail-value, .timeline__desc, .timeline__company,
+.skill-category__desc, .contact__info-value, .footer__tagline, .vc__name, .vc__cat { font-size: max(0.9375rem, 1em); }
+.section__subtitle, .hero__subtitle { font-size: 1.0625rem; }
+.vc__cat { font-size: 0.8125rem; }
+
+/* weights: 400 and 600 only */
+.nav__link, .stat-card__label, .form__label, .vp a, .vp button, .vw__filters button,
+.footer a, .skills__software-grid span, .software-item span { font-weight: 400; }
+.project-card__title, .timeline__role, .skill-category__title, .vc__name, strong, b { font-weight: 600; }
+
+/* display caps: slight opening only */
+.hero__title-line, .section__title { letter-spacing: 0.01em; }
+.section__title { line-height: 1; }
+.mobile-menu__link, .nav__logo, .footer__logo { letter-spacing: 0.05em; }
+.project-card__title, .timeline__role, .skill-category__title { letter-spacing: -0.01em; line-height: 1.25; }
+
+/* small caps labels: one style everywhere */
+.hero__label, .section__label, .project-card__category, .timeline__date, .about__detail-label,
+.about__badge-text, .contact__info-label, .skills__software-title, .stat-card__label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; }
+.hero__scroll span, .scroll-indicator span { font-size: 0.75rem; letter-spacing: 0.12em; }
+.nav__link, .nav__cta { font-size: 0.875rem; letter-spacing: 0; }
+.footer__links a, .footer__bottom p, .form__error { font-size: 0.8125rem; }
