@@ -1750,3 +1750,8 @@ a.contact__info-value:hover {
 .project-card[data-video] .vc__play { pointer-events: none; z-index: 2; }
 .project-card[data-video]:hover .vc__play { opacity: 0; }
 .project-card[data-video]:focus-visible { outline: 3px solid var(--accent-amber); outline-offset: 3px; }
+
+/* one 4:5 shape for every video thumbnail */
+.vc__shot { aspect-ratio: 4 / 5; }
+.vc__shot img { height: 100%; object-fit: cover; }
+.project-card[data-video] .project-card__image { height: auto; aspect-ratio: 4 / 5; }

@@ -11,10 +11,11 @@
     b.setAttribute('aria-label', 'Play ' + v.title);
     const shot = el('span', 'vc__shot'), img = el('img');
     img.loading = 'lazy'; img.alt = ''; img.referrerPolicy = 'no-referrer';
-    // the six featured videos (first in videos.js) use the same picked frames as the home slider
-    const n = window.VIDEOS.indexOf(v);
-    img.src = n < 6 ? `assets/featured/${n + 1}.jpg` : `https://drive.google.com/thumbnail?id=${v.id}&sz=w640`;
-    img.onload = () => { v.tall = img.naturalHeight > img.naturalWidth; };
+    const own = v.id in window.THUMBS;
+    img.src = own ? `assets/thumbs/${v.id}.jpg` : `https://drive.google.com/thumbnail?id=${v.id}&sz=w640`;
+    // our own thumbnails are all 4:5, so orientation comes from thumbs.js
+    if (own) v.tall = !!window.THUMBS[v.id];
+    img.onload = () => { if (!own) v.tall = img.naturalHeight > img.naturalWidth; };
     img.onerror = () => img.remove();
     shot.append(img, el('span', 'vc__play'));
     b.append(shot, el('span', 'vc__name', v.title), el('span', 'vc__cat', v.cats[0]));
@@ -63,7 +64,7 @@
     if (!v) return;
     e.preventDefault();
     const img = c.querySelector('img');
-    v.tall = img.naturalHeight > img.naturalWidth;
+    v.tall = v.id in window.THUMBS ? !!window.THUMBS[v.id] : img.naturalHeight > img.naturalWidth;
     open(v);
   };
   document.addEventListener('click', featured);
